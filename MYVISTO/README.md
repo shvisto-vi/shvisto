@@ -20,18 +20,20 @@
 
 ### 安装技能
 
-**方式 A：源码目录（推荐）**
+**方式 A：源码目录（推荐，在仓库根目录执行）**
 
 ```bash
+mkdir -p ~/.codebuddy/skills
 cp -r MYVISTO/notice-to-xhs-cards ~/.codebuddy/skills/
 ```
 
 **方式 B：打包文件**
 
-`dist/notice-to-xhs-cards.skill` 是已校验、已打包的技能包：
+`MYVISTO/dist/notice-to-xhs-cards.skill` 是已校验、已打包的技能包，压缩包内已带 `notice-to-xhs-cards/` 顶层目录，直接解压到技能目录即可：
 
 ```bash
-unzip -q MYVISTO/dist/notice-to-xhs-cards.skill -d ~/.codebuddy/skills/notice-to-xhs-cards
+mkdir -p ~/.codebuddy/skills
+unzip -q MYVISTO/dist/notice-to-xhs-cards.skill -d ~/.codebuddy/skills/
 ```
 
 也可以在 WorkBuddy / CodeBuddy 的「技能管理 → 导入技能」中选择 `.skill` 文件（视版本支持）。
