@@ -57,7 +57,7 @@ unzip -q MYVISTO/dist/notice-to-xhs-cards.skill -d ~/.codebuddy/skills/
 ```
 仓库根目录
 ├── .gitignore
-├── LICENSE                          # 如有
+├── LICENSE                          # 仅 myvisto 仓库提供
 └── MYVISTO/
     ├── README.md
     ├── dist/
@@ -98,4 +98,4 @@ unzip -q MYVISTO/dist/notice-to-xhs-cards.skill -d ~/.codebuddy/skills/
 
 ## 许可
 
-以仓库根目录 `LICENSE` 为准。
+以 myvisto 仓库 `LICENSE` 为准。
