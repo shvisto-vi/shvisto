@@ -53,22 +53,24 @@ unzip -q MYVISTO/dist/notice-to-xhs-cards.skill -d ~/.codebuddy/skills/notice-to
 ## 文件结构
 
 ```
-MYVISTO/
+仓库根目录
 ├── .gitignore
-├── README.md
-├── dist/
-│   └── notice-to-xhs-cards.skill    # 已打包技能，可直接安装
-└── notice-to-xhs-cards/
-    ├── SKILL.md                     # 触发条件与 S0–S6 流程
-    ├── scripts/
-    │   ├── render_cards.py          # JSON → 6 页卡片 PNG（1242×1660）
-    │   ├── preflight.py             # 字数、违禁词、号码、元数据自检
-    │   └── build_publish_html.py    # 文案 md + 配图 → 一键发布页 HTML
-    ├── references/
-    │   ├── design-system.md         # 版式、色板、页型字段
-    │   └── copy-compliance.md       # 标题公式、家长口吻、合规清单
-    └── assets/
-        └── example_cards.json       # 完整示例（寒假转学 6 页）
+├── LICENSE                          # 如有
+└── MYVISTO/
+    ├── README.md
+    ├── dist/
+    │   └── notice-to-xhs-cards.skill    # 已打包技能，可直接安装
+    └── notice-to-xhs-cards/
+        ├── SKILL.md                     # 触发条件与 S0–S6 流程
+        ├── scripts/
+        │   ├── render_cards.py          # JSON → 6 页卡片 PNG（1242×1660）
+        │   ├── preflight.py             # 字数、违禁词、号码、元数据自检
+        │   └── build_publish_html.py    # 文案 md + 配图 → 一键发布页 HTML
+        ├── references/
+        │   ├── design-system.md         # 版式、色板、页型字段
+        │   └── copy-compliance.md       # 标题公式、家长口吻、合规清单
+        └── assets/
+            └── example_cards.json       # 完整示例（寒假转学 6 页）
 ```
 
 ## 配图色板
